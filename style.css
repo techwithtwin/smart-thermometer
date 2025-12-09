@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  --primary: #36ae9c;
+
+  font-family: "Roboto", sans-serif;
+  background-color: #011c1a;
+  padding: 2rem;
+}
+
+h1 {
+  color: var(--primary);
+  font-family: "Pacifico", cursive;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.left,
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.actions > div {
+  border: 2px solid var(--primary);
+  padding: 0.4rem;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.actions > div:hover {
+  background-color: #36ae9c74;
+  cursor: pointer;
+}
+.card {
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: 30% 70%;
+  background-color: #0b3c3e;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card-content {
+  color: white;
+}
+main {
+  margin-top: 1rem;
+}
